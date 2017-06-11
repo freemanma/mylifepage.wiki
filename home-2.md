@@ -5,6 +5,6 @@
 
 ![fighting freeman](https://github.com/freemanma/fman/blob/gh-pages/images/psb.jpg)
 
-或者，你还可能听到一些声音：[梦里水乡](https://github.com/freemanma/fman/blob/gh-pages/%E6%A2%A6%E9%87%8C%E6%B0%B4%E4%B9%A1.mp3)
+或者，你还可能下载我上传的[文件]：(https://github.com/freemanma/mylifepage/releases/download/v1/4-01.zip)
 
 
