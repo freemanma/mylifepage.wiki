@@ -5,6 +5,6 @@
 
 ![fighting freeman](https://github.com/freemanma/fman/blob/gh-pages/images/psb.jpg)
 
-或者，你还可能下载我上传的[文件]：(https://github.com/freemanma/mylifepage/releases/download/v1/4-01.zip)
+或者，你还可能下载我上传的[文件](https://github.com/freemanma/mylifepage/releases/download/v1/4-01.zip)
 
 
