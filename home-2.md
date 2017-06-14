@@ -7,4 +7,6 @@
 
 或者，你还可能下载我上传的[文件](https://github.com/freemanma/mylifepage/releases/download/v1/4-01.zip)
 
+![cml](https://github.com/freemanma/mylifepage/blob/master/cml.png)
+
 
