@@ -4,7 +4,7 @@ Key Qualifications
 * The ideal candidate should have 5+ years of experience in high-speed serial links
 * Very knowledgeable about the common high-speed serial data protocols
 * Good knowledge of analog CMOS designs
-* Experience with high speed digital circuits (e.g., serializer, deserializer, counters, dividers, etc.) and static timing * analysis tools (e.g., Nanotime, Primetime, etc.)
+* Experience with high speed digital circuits (e.g., serializer, deserializer, counters, dividers, etc.) and static timing analysis tools (e.g., Nanotime, Primetime, etc.)
 * Experience in analyzing link budget for high-speed serial links
 * Good knowledge of different CDR architectures
 * Good knowledge of Tx/Rx equalization techniques
